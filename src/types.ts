@@ -6,7 +6,7 @@ export type Format = 'esm' | 'cjs' | 'iife' | 'umd'
 // 基础配置接口
 export interface TsupConfig {
   // 入口文件
-  entry: string | string[]
+  entry?: string | string[]
   // 输出目录
   outDir?: string
   // 输出格式
