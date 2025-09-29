@@ -1,0 +1,37 @@
+{
+  "name": "my-tsup",
+  "version": "1.0.0",
+  "description": "A fast build tool based on esbuild, inspired by tsup",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "my-tsup": "./bin/tsup.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "typescript",
+    "build",
+    "bundle",
+    "esbuild",
+    "tsup"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "esbuild": "^0.19.0",
+    "commander": "^11.0.0",
+    "chalk": "^4.1.2",
+    "cosmiconfig": "^8.3.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0"
+  },
+  "engines": {
+    "node": ">=16"
+  }
+}
